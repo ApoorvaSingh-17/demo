@@ -7,4 +7,5 @@
 
 
 // Interface is used to define the structure of object
+//object
  
